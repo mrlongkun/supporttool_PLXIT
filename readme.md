@@ -70,6 +70,16 @@ Phần mềm được thiết kế theo giao diện phân tab rõ ràng, tối �
 * **Cách sử dụng:** Tải file `SupportTool.exe` về máy, copy vào thư mục làm việc (hoặc để ngoài Desktop) và click đúp chuột để chạy trực tiếp với quyền Administrator.
 
 ---
+Phiên bản v1.0.6
+Tự động đồng bộ dịch vụ KTMS khi kết nối AGAS: Khi bật chế độ điều khiển máy AGAS và bấm Kết nối thành công, groupbox KTMS tự động làm mới trạng thái dịch vụ KTMS trên máy AGAS (.100), đồng thời cập nhật nhãn trạng thái kết nối ngay trên giao diện.
+Bổ sung quản trị dịch vụ PPS (.100) trên Tab Cài đặt:
+Thu gọn hợp lý groupbox Test API để bổ sung groupbox PPS (192.168.1.100) ngay bên cạnh KTMS.
+Hỗ trợ đầy đủ các thao tác: Refresh, Start, Stop, Restart, Services, Kill PPS.
+Nhận diện phiên bản (Version) của KTMS & PPS: Tự động đọc phiên bản file .exe của dịch vụ KTMS và PPS (cả trên máy Local qua Registry và máy Remote .100 qua WMI) để hiển thị trực tiếp lên tiêu đề groupbox.
+Khởi động tức thì, chống treo giao diện:
+Loại bỏ việc tự động quét service KTMS và PPS lúc mới mở tool; cả hai hiển thị mặc định Status: Chưa kiểm tra.
+Bổ sung Ping nhanh (500ms) trước khi truy vấn service từ xa, tránh treo giao diện khi máy .100 đang offline.
+Căn chỉnh thẩm mỹ Tab Cài đặt: Đồng bộ lề các groupbox, mở rộng ô Server SQL và DB Name để hiển thị đầy đủ 192.168.1.100\sqlexpress, căn bằng chiều cao 3 khung Test API, KTMS và PPS.
 
 ## 👨‍💻 Thông Tin Phát Triển & Bản Quyền
 
